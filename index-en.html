@@ -3,193 +3,196 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jaime (Jimbo) Vicente | Game Designer and Programmer</title>
+    <meta name="description" content="Portfolio of Jaime (Jimbo) Vicente Arroyo, a software and game developer focused on C++, C#, gameplay and low-level systems.">
+    <meta name="theme-color" content="#8A4300">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jaime (Jimbo) Vicente | Game Developer">
+    <meta property="og:description" content="Software and game developer focused on C++, C#, gameplay and low-level systems.">
+    <title>Jaime (Jimbo) Vicente | Game Developer</title>
     <link rel="stylesheet" href="styles/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=VT323&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="scanlines"></div>
+    <a class="skip-link" href="#about">Skip to content</a>
+    <div class="scanlines" aria-hidden="true"></div>
 
-    <nav class="game-nav">
-        <div class="logo">JIMBO_WORKS</div>
+    <nav class="game-nav" aria-label="Main navigation">
+        <a class="logo" href="#about" aria-label="Jimbo Works, home">JIMBO_WORKS</a>
         <ul class="nav-links">
-            <li><a href="#about">[ STATUS ]</a></li>
-            <li><a href="#skills">[ SKILL TREE ]</a></li>
-            <li><a href="#projects">[ QUEST LOG ]</a></li>
-            <li><a href="#contact">[ MULTIPLAYER ]</a></li>
-            <li><a href="index.html" style="color: var(--gold);">[ ES ]</a></li>
+            <li><a href="#about">[ PROFILE ]</a></li>
+            <li><a href="#education">[ EDUCATION ]</a></li>
+            <li><a href="#skills">[ SKILLS ]</a></li>
+            <li><a href="#projects">[ PROJECTS ]</a></li>
+            <li><a href="#contact">[ CONTACT ]</a></li>
+            <li><a href="index.html" lang="es" hreflang="es" class="language-link">[ ES ]</a></li>
         </ul>
     </nav>
 
-    <header class="hero" id="about">
-        <div class="hero-content">
-            <h1 class="glitch-text">HI, I AM <span class="highlight">JAIME (JIMBO) VICENTE</span></h1>
-            <h2 class="typewriter-text" id="typewriter"></h2>
-            <p>I am currently about to finish my degree in Game Development at the Complutense University of Madrid (UCM). I am particularly interested in game design, gameplay programming, game systems and architecture. I have participated in various creative projects as a designer and programmer and won several awards and mentions at various events.</p>
-            <a href="#projects" class="btn-primary">VIEW QUESTS <span>▶</span></a>
-        </div>
-        <div class="hero-avatar">
-            <div class="avatar-placeholder">
-                <img src="img/perfil.jpg" alt="Jaime Vicente" style="width: 100%; height: 100%; object-fit: cover;">
+    <main>
+        <header class="hero" id="about">
+            <div class="hero-content">
+                <h1 class="glitch-text">HI, I'M <span class="highlight">JAIME (JIMBO) VICENTE</span></h1>
+                <h2 class="typewriter-text" id="typewriter" aria-label="Software and game developer"></h2>
+                <p>I'm a software and game developer focused on C++ and C#. I've built gameplay and low-level systems for academic projects and game jams. I'm keen to deliver efficient technical solutions and help create great game experiences.</p>
+                <p class="availability">Madrid, Spain · Open to remote opportunities</p>
+                <a href="#projects" class="btn-primary">VIEW PROJECTS <span aria-hidden="true">▶</span></a>
             </div>
-        </div>
-    </header>
+            <div class="hero-avatar">
+                <div class="avatar-placeholder">
+                    <img src="img/perfil.jpg" alt="Portrait of Jaime Vicente" width="380" height="380" fetchpriority="high">
+                </div>
+            </div>
+        </header>
 
-    <section id="education" class="education-section hidden">
-        <h2 class="section-title">/// CHARACTER BACKGROUND (EDUCATION)</h2>
-        
-        <div class="education-container">
-            <div class="edu-item">
-                <div class="edu-card">
-                    <div class="edu-header">
-                        <h3>Bachelor's degree in Game Development</h3>
-                        <span class="edu-date">2022 - 2026</span>
+        <section id="education" class="education-section hidden" aria-labelledby="education-title">
+            <h2 class="section-title" id="education-title">/// CHARACTER BACKGROUND (EDUCATION)</h2>
+            <div class="education-container">
+                <article class="edu-item">
+                    <div class="edu-card">
+                        <div class="edu-header">
+                            <h3>Master's in Game Design and Development</h3>
+                            <span class="edu-date">2026 – 2027</span>
+                        </div>
+                        <p class="institution">Complutense University of Madrid (UCM)</p>
                     </div>
-                    <p class="institution">Complutense University of Madrid (UCM)</p>
-                    <p class="edu-desc">Specilization in gameplay and low-level programming. Active participation in faculty projects and industry events.</p>
-                </div>
-            </div>
-
-            <div class="edu-item">
-                <div class="edu-card">
-                    <div class="edu-header">
-                        <h3>High school</h3>
-                        <span class="edu-date">2020 - 2022</span>
+                </article>
+                <article class="edu-item">
+                    <div class="edu-card">
+                        <div class="edu-header">
+                            <h3>Bachelor's in Game Development</h3>
+                            <span class="edu-date">2022 – 2026</span>
+                        </div>
+                        <p class="institution">Complutense University of Madrid (UCM)</p>
                     </div>
-                    <p class="institution">I.E.S. Norba Caesarina (Cáceres, Spain)</p>
-                    <p class="edu-desc">Finished with honorary mentions - Grade: 10</p>
-                </div>
+                </article>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="skills" class="skills-section">
-        <h2 class="section-title">/// SKILL TREE (SKILLS)</h2>
-        <div class="skills-container hidden">
-            <div class="skill-category">
-                <h3>Programming & engines</h3>
-                <div class="tags">
-                    <span class="tag">Gameplay</span>
-                    <span class="tag">Systems</span>
-                    <span class="tag">Architecture</span>
-                    <span class="tag">Unity (4+ years)</span>
-                    <span class="tag">Unreal Engine</span>
-                </div>
+        <section id="skills" class="skills-section" aria-labelledby="skills-title">
+            <h2 class="section-title" id="skills-title">/// SKILL TREE (SKILLS)</h2>
+            <div class="skills-container hidden">
+                <article class="skill-category">
+                    <h3>Languages and engines</h3>
+                    <div class="tags"><span class="tag">C++</span><span class="tag">C#</span><span class="tag">Lua</span><span class="tag">Java</span><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">Unity 6</span><span class="tag">Unreal Engine 5</span></div>
+                </article>
+                <article class="skill-category">
+                    <h3>APIs and SDKs</h3>
+                    <div class="tags"><span class="tag">SDL3</span><span class="tag">PhysX</span><span class="tag">OpenGL</span><span class="tag">Ogre3D</span><span class="tag">Dear ImGui</span><span class="tag">GLFW</span><span class="tag">PS5 SDK</span><span class="tag">CUDA</span></div>
+                </article>
+                <article class="skill-category">
+                    <h3>Tools and practices</h3>
+                    <div class="tags"><span class="tag">Visual Studio</span><span class="tag">Git</span><span class="tag">SVN</span><span class="tag">JetBrains</span><span class="tag">CMake</span><span class="tag">GitHub Projects</span><span class="tag">Agile methods</span><span class="tag">Code review</span><span class="tag">Optimization</span><span class="tag">Multidisciplinary teamwork</span></div>
+                </article>
+                <article class="skill-category">
+                    <h3>Languages</h3>
+                    <div class="tags"><span class="tag">Spanish (native)</span><span class="tag">English (B2)</span></div>
+                </article>
             </div>
-            <div class="skill-category">
-                <h3>Low-Level knowledge</h3>
-                <div class="tags">
-                    <span class="tag">C/C++</span>
-                    <span class="tag">Custom engines</span>
-                    <span class="tag">PS5 SDK</span>
-                    <span class="tag">SDL3</span>
-                    <span class="tag">PhysX</span>
-                    <span class="tag">OpenGL</span>
-                    <span class="tag">Ogre3D</span>
-                    <span class="tag">Optimization</span>
-                </div>
-            </div>
-            <div class="skill-category">
-                <h3>Game design</h3>
-                <div class="tags">
-                    <span class="tag">Level design</span>
-                    <span class="tag">Gameplay design</span>
-                </div>
-            </div>
-            <div class="skill-category">
-                <h3>Languages</h3>
-                <div class="tags">
-                    <span class="tag">Native Spanish</span>
-                    <span class="tag">Professional English</span>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="projects" class="quests-section">
-        <h2 class="section-title">/// QUEST LOG (EXPERIENCE)</h2>
-        <div class="grid-container">
-            
-            <article class="project-card hidden">
-                <div class="card-image">ANDY_ENGINE</div>
-                <div class="card-info">
-                    <h3>Custom game engine</h3>
-                    <p>Developed a game engine from scratch working in a team of 10 people (2025).</p>
-                    <div class="tags">
-                        <span class="tag">C++</span>
-                        <span class="tag">Architecture</span>
-                        <span class="tag">Low-Level</span>
-                        <span class="tag">Ogre3D</span>
-                        <span class="tag">Physx</span>
+        <section id="projects" class="quests-section" aria-labelledby="projects-title">
+            <h2 class="section-title" id="projects-title">/// QUEST LOG (PROJECTS)</h2>
+            <div class="grid-container">
+                <article class="project-card hidden">
+                    <div class="card-image" aria-hidden="true">ANDY_TRACER</div>
+                    <div class="card-info">
+                        <p class="project-date">May – June 2026</p>
+                        <h3>Andy Tracer</h3>
+                        <p>A CUDA hardware-accelerated ray tracing engine. I implemented the ray tracing architecture, rendering performance improvements, and object management with AABBs and a node tree.</p>
+                        <div class="tags"><span class="tag">C++</span><span class="tag">CUDA</span><span class="tag">Ray tracing</span><span class="tag">AABB</span></div>
+                        <a href="https://github.com/itsJ1mbo/Andy-Tracer" class="btn-secondary" target="_blank" rel="noopener noreferrer">VIEW REPOSITORY <span class="visually-hidden"> (opens in a new tab)</span></a>
                     </div>
-                    <a href="https://github.com" class="btn-secondary" target="_blank" rel="noopener noreferrer">VIEW REPOSITORY</a>
-                </div>
-            </article>
-
-            <article class="project-card hidden">
-                <div class="card-image">HÖLLENHAUS</div>
-                <div class="card-info">
-                    <h3>C++ Game</h3>
-                    <p>Created a game from scratch using external libraries and C++ in a team (2024).</p>
-                    <div class="tags">
-                        <span class="tag">C++</span>
-                        <span class="tag">SDL3</span>
+                </article>
+                <article class="project-card hidden">
+                    <div class="card-image" aria-hidden="true">ANDY_VALIDATOR</div>
+                    <div class="card-info">
+                        <p class="project-date">May 2026</p>
+                        <h3>Andy Validator</h3>
+                        <p>A tool for validating 3D FBX models for games. I designed the architecture, managed multithreading, converted FBX data for OpenGL, and integrated the UI with Dear ImGui.</p>
+                        <div class="tags"><span class="tag">C++</span><span class="tag">FBX</span><span class="tag">OpenGL</span><span class="tag">Dear ImGui</span><span class="tag">Multithreading</span></div>
+                        <a href="https://github.com/itsJ1mbo/Andy-Validator" class="btn-secondary" target="_blank" rel="noopener noreferrer">VIEW REPOSITORY <span class="visually-hidden"> (opens in a new tab)</span></a>
                     </div>
-                    <a href="https://itch.io" class="btn-secondary" target="_blank" rel="noopener noreferrer">VIEW REPOSITORY</a>
-                </div>
-            </article>
-
-            <article class="project-card hidden">
-                <div class="card-image">UNITY_GAMES</div>
-                <div class="card-info">
-                    <h3>Unity Projects</h3>
-                    <p>Over 4 years of experience developing multiple games and participating in events and jams with awards and mentions.</p>
-                    <div class="tags">
-                        <span class="tag">Unity</span>
-                        <span class="tag">C#</span>
-                        <span class="tag">Game design</span>
-                        <span class="tag">Gameplay</span>
+                </article>
+                <article class="project-card hidden">
+                    <div class="card-image" aria-hidden="true">CANDELA_BROS</div>
+                    <div class="card-info">
+                        <p class="project-date">January 2026</p>
+                        <h3>Candela Bros</h3>
+                        <p>Game project published on Itch.io.</p>
+                        <div class="tags"><span class="tag">Video games</span></div>
+                        <a href="https://jesuggc.itch.io/candela-bros" class="btn-secondary" target="_blank" rel="noopener noreferrer">PLAY ON ITCH.IO <span class="visually-hidden"> (opens in a new tab)</span></a>
                     </div>
-                    <a href="https://itsjimbo.itch.io" class="btn-secondary" target="_blank" rel="noopener noreferrer">VIEW PORTFOLIO</a>
-                </div>
-            </article>
-
-        </div>
-    </section>
+                </article>
+                <article class="project-card hidden">
+                    <div class="card-image" aria-hidden="true">A_GAME_ABOUT_A_CUBE</div>
+                    <div class="card-info">
+                        <p class="project-date">August 2025</p>
+                        <h3>A Game About a Cube</h3>
+                        <p>Game project published on Itch.io.</p>
+                        <div class="tags"><span class="tag">Video games</span></div>
+                        <a href="https://itsjimbo.itch.io/a-game-about-a-cube" class="btn-secondary" target="_blank" rel="noopener noreferrer">PLAY ON ITCH.IO <span class="visually-hidden"> (opens in a new tab)</span></a>
+                    </div>
+                </article>
+                <article class="project-card hidden">
+                    <div class="card-image" aria-hidden="true">ANDY_ENGINE</div>
+                    <div class="card-info">
+                        <p class="project-date">January – June 2025</p>
+                        <h3>Andy Engine</h3>
+                        <p>A 3D game engine built from scratch in C++ with a team of 11. I worked on the overall architecture and integrated the Ogre3D rendering and PhysX physics engines.</p>
+                        <div class="tags"><span class="tag">C++</span><span class="tag">Ogre3D</span><span class="tag">PhysX</span><span class="tag">Architecture</span></div>
+                        <a href="https://proyecto3-fdi-ucm.github.io/2425-Grupo01-AndyEngine/" class="btn-secondary" target="_blank" rel="noopener noreferrer">VIEW PROJECT <span class="visually-hidden"> (opens in a new tab)</span></a>
+                    </div>
+                </article>
+                <article class="project-card hidden">
+                    <div class="card-image" aria-hidden="true">TECHNO_POOPY</div>
+                    <div class="card-info">
+                        <p class="project-date">January 2025</p>
+                        <h3>Techno Poopy</h3>
+                        <p>Game project published on Itch.io.</p>
+                        <div class="tags"><span class="tag">Video games</span></div>
+                        <a href="https://danzhu26.itch.io/techno-poopy" class="btn-secondary" target="_blank" rel="noopener noreferrer">PLAY ON ITCH.IO <span class="visually-hidden"> (opens in a new tab)</span></a>
+                    </div>
+                </article>
+                <article class="project-card hidden">
+                    <div class="card-image" aria-hidden="true">HÖLLENHAUS</div>
+                    <div class="card-info">
+                        <p class="project-date">January – June 2024</p>
+                        <h3>Höllenhaus</h3>
+                        <p>Academic game project published on Itch.io.</p>
+                        <div class="tags"><span class="tag">C++</span></div>
+                        <div class="tags"><span class="tag">SDL</span></div>
+                        <a href="https://nievalon.itch.io/hollenhaus" class="btn-secondary" target="_blank" rel="noopener noreferrer">PLAY ON ITCH.IO <span class="visually-hidden"> (opens in a new tab)</span></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
 
     <footer id="contact" class="footer-section">
         <div class="footer-box">
-            <h2>/// MULTIPLAYER</h2>
-            <p>If you want to contact, feel free to send me a message.</p>
+            <h2>/// CONTACT</h2>
+            <p>Have an interesting project? Let's talk.</p>
             <form id="my-form" action="https://formspree.io/f/mlgagaqd" method="POST" class="contact-form">
-                <input type="text" name="name" placeholder="Full name" required>
-                <input type="email" name="email" placeholder="Email adress" required>
-                <textarea name="message" placeholder="Message..." required></textarea>
+                <label for="name">Name</label>
+                <input id="name" type="text" name="name" autocomplete="name" placeholder="Full name" required>
+                <label for="email">Email</label>
+                <input id="email" type="email" name="email" autocomplete="email" placeholder="you@email.com" required>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Your message..." required></textarea>
                 <button type="submit" class="btn-primary">SEND MESSAGE ✉</button>
             </form>
-            <div id="status" class="status-msg"></div>
-            <div class="social-links">
-                <a href="https://itsjimbo.itch.io" target="_blank" rel="noopener noreferrer" title="Itch.io">
-                    <i class="fa-brands fa-itch-io"></i>
-                </a>
-                <a href="https://github.com/itsJ1mbo" target="_blank" rel="noopener noreferrer" title="GitHub">
-                    <i class="fa-brands fa-github"></i>
-                </a>
-                <a href="https://linkedin.com/in/jaime-vicente-arroyo" target="_blank" rel="noopener noreferrer" title="LinkedIn">
-                    <i class="fa-brands fa-linkedin"></i>
-                </a>
-                <a href="https://twitter.com/jimbi04" target="_blank" rel="noopener noreferrer" title="Twitter">
-                    <i class="fa-brands fa-x-twitter"></i>
-                </a>
-                <a href="https://www.instagram.com/j1mbooooo" target="_blank" rel="noopener noreferrer" title="Instagram">
-                    <i class="fa-brands fa-instagram"></i>
-                </a>
+            <div id="status" class="status-msg" role="status" aria-live="polite"></div>
+            <div class="social-links" aria-label="External profiles">
+                <a href="https://itsjimbo.itch.io/" target="_blank" rel="noopener noreferrer" aria-label="Itch.io"><i class="fa-brands fa-itch-io" aria-hidden="true"></i></a>
+                <a href="https://github.com/itsJ1mbo" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/jaime-vicente-arroyo/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
             </div>
-            <p class="copyright">© 2026 Jaime (Jimbo) Vicente Arroyo. Leveling up @ UCM.</p>
+            <p class="copyright">© 2026 Jaime (Jimbo) Vicente Arroyo.</p>
         </div>
     </footer>
-
-    <script src="styles/main.js"></script>
+    <script src="styles/main.js" defer></script>
 </body>
 </html>
